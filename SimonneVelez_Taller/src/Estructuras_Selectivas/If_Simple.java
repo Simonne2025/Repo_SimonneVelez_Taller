@@ -1,3 +1,5 @@
+package Estructuras_Selectivas;
+
 import java.util.Scanner;
 
 public class If_Simple {

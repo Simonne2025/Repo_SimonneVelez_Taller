@@ -1,3 +1,5 @@
+package Estructuras_Repetitivas;
+
 import java.util.Scanner;
 
 public class While_Basico {

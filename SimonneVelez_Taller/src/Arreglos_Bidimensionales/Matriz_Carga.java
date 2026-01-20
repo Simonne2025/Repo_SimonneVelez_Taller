@@ -1,3 +1,5 @@
+package Arreglos_Bidimensionales;
+
 import java.util.Scanner;
 
 /**
